@@ -6,11 +6,11 @@
   "commit": "032fe53f10d4319e79a4733a756a73308b744823",
   "owner": "sdc-ac2020",
   "repo": "t-embed-js-files",
-  "path": "/",
+  "path": "/t-embed-js-files",
   "supported-devices": [
     "Lilygo T-Embed"
   ],
   "files": [
-    { "source": "main.js", "destination": "pw-gen.js" }
+    { "source": "pw-gen.js", "destination": "pw-gen.js" }
   ]
 }
