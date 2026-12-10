@@ -3,7 +3,7 @@
   "description": "Random 12 character password generator",
   "category": "Tools",
   "version": "1.0.0",
-  "commit": "<full-40-character-commit-hash>",
+  "commit": "032fe53f10d4319e79a4733a756a73308b744823",
   "owner": "sdc-ac2020",
   "repo": "t-embed-js-files",
   "path": "/",
