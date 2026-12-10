@@ -1,0 +1,16 @@
+{
+  "name": "pw-gen",
+  "description": "Random 12 character password generator",
+  "category": "Tools",
+  "version": "1.0.0",
+  "commit": "<full-40-character-commit-hash>",
+  "owner": "sdc-ac2020",
+  "repo": "t-embed-js-files",
+  "path": "/",
+  "supported-devices": [
+    "Lilygo T-Embed"
+  ],
+  "files": [
+    { "source": "main.js", "destination": "pw-gen.js" }
+  ]
+}
